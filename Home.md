@@ -18,10 +18,14 @@ Welcome to the LAARiD wiki!
     * [android-libhardware-legacy](https://github.com/laarid/package_android-libhardware-legacy)
     * [android-libnativehelper](https://github.com/laarid/package_android-libnativehelper)
 7. Build packages:
+    * [android-drm-gralloc](https://github.com/laarid/package_android-drm-gralloc) (stage 1)
     * [android-system-core](https://github.com/laarid/package_android-system-core) (stage 2)
-8. TBD:
-    * [android-drm-gralloc](https://github.com/laarid/package_android-drm-gralloc)
-    * [android-drm-hwcomposer](https://github.com/laarid/package_android-drm-hwcomposer)
-    * [debian-mesa](https://github.com/laarid/package_debian-mesa)
+8. Build packages:
     * [android-frameworks-native](https://github.com/laarid/package_android-frameworks-native) (stage 1)
+9. Build packages:
+    * [debian-mesa](https://github.com/laarid/package_debian-mesa)
+10. Build packages:
+    * [android-drm-gralloc](https://github.com/laarid/package_android-drm-gralloc) (stage 2)
     * [android-frameworks-native](https://github.com/laarid/package_android-frameworks-native) (stage 2)
+11. Build packages:
+    * [android-drm-hwcomposer](https://github.com/laarid/package_android-drm-hwcomposer)
